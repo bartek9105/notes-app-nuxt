@@ -1,0 +1,16 @@
+app/app.vue
+  h_22d2fe95cfac76 3
+app/assets/css/tailwind.css
+  h_22d2fe95cfac76 149
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.10",
+  "base_commit_sha": "fede581ca8bf9374a9e1422e83e20d76de98370b",
+  "prompts": {},
+  "humans": {
+    "h_22d2fe95cfac76": {
+      "author": "Bartłomiej Matoga <bartek9105@gmail.com>"
+    }
+  }
+}
