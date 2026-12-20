@@ -1,4 +1,3 @@
-/* Self-hosted fonts (no request to Google Fonts) */
 @import "@fontsource-variable/geist";
 @import "@fontsource-variable/geist-mono";
 
@@ -7,17 +6,6 @@
 @import "shadcn-vue/tailwind.css";
 
 @custom-variant dark (&:is(.dark *));
-
-/*
- * Design tokens — mirrors the Figma file (🎨 Color Palette v2, Aa Typography v2).
- *
- * Layer 1 · Primitives (Figma "Primitives v2"): raw colour scales.
- *   Utilities: bg-indigo-500, text-neutral-600 … Prefer semantic tokens in UI code.
- * Layer 2 · Semantic (Figma "Workspace v2"): what a colour is for.
- *   Utilities: bg-canvas, bg-surface, text-fg-secondary, border-line …
- * Layer 3 · shadcn-vue variables (--primary, --muted …) point at the semantic
- *   tokens, so every shadcn-vue component follows the design automatically.
- */
 
 /* ── Layer 1 · Primitives ─────────────────────────────────────────────── */
 @theme {
@@ -158,8 +146,7 @@
   --sidebar-ring: var(--border-accent);
 }
 
-/* Dark mode is not designed yet — these are shadcn-vue's neutral defaults,
-   kept so components don't break if .dark is ever applied. */
+/* Dark mode is not designed yet - shadcn defaults */
 .dark {
   --background: oklch(0.145 0 0);
   --foreground: oklch(0.985 0 0);
@@ -261,7 +248,7 @@
   --radius-3xl: calc(var(--radius) * 2.2);
   --radius-4xl: calc(var(--radius) * 2.6);
 
-  /* Shadows (Figma effect styles v2/Shadow/*, v2/Focus Ring) */
+  /* Shadows */
   --shadow-xs: 0 1px 2px rgb(10 10 20 / 0.06); /* buttons (Primary, Secondary) */
   --shadow-popover:
     0 12px 32px rgb(10 10 20 / 0.12), 0 2px 6px rgb(10 10 20 / 0.06);
@@ -271,9 +258,6 @@
   --shadow-focus: 0 0 0 3px rgb(80 70 229 / 0.14);
 }
 
-/* Type scale (Figma text styles v2/*). Each class sets size, line height,
-   tracking and weight together — use them instead of text-sm + font-medium.
-   rem values: 16px = 1rem, so text scales with the user's browser setting. */
 @theme {
   --text-title-xl: 1.75rem; /* 28 / 36 */
   --text-title-xl--line-height: 2.25rem;
