@@ -1,0 +1,28 @@
+nuxt.config.ts
+  h_22d2fe95cfac76 32-38
+app/types/database.types.ts
+  h_22d2fe95cfac76 1-217
+supabase/config.jsonc
+  h_22d2fe95cfac76 36,62,74,82,93,117,150,182,189,212,243,326-327,359,368,395-396,403,438,448-449,472,496-497
+package-lock.json
+  ai_agent 13,26,28,2403-2415,3382-3652,4070-4079,7538-7546,11646-11665,12113-12118
+supabase/migrations/20261221232338_notes_updated_at.sql
+  h_22d2fe95cfac76 1-7
+app/components/note/NoteListView.vue
+  h_22d2fe95cfac76 21
+.env.example
+  h_22d2fe95cfac76 1-2
+supabase/migrations/20261221224840_notes.sql
+  h_22d2fe95cfac76 1-20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.10",
+  "base_commit_sha": "0d12f2c69440f7aaaf9ebe0eb759ac10c1eaad40",
+  "prompts": {},
+  "humans": {
+    "h_22d2fe95cfac76": {
+      "author": "Bartłomiej Matoga <bartek9105@gmail.com>"
+    }
+  }
+}
