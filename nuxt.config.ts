@@ -1,12 +1,12 @@
-import { fileURLToPath } from 'node:url'
-import tailwindcss from '@tailwindcss/vite'
+import { fileURLToPath } from "node:url";
+import tailwindcss from "@tailwindcss/vite";
 
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
-  compatibilityDate: '2025-07-15',
+  compatibilityDate: "2025-07-15",
   devtools: { enabled: true },
-  modules: ['shadcn-nuxt'],
-  css: ['~/assets/css/tailwind.css'],
+  modules: ["shadcn-nuxt", "@nuxtjs/supabase"],
+  css: ["~/assets/css/tailwind.css"],
   vite: {
     plugins: [tailwindcss()],
     resolve: {
@@ -16,15 +16,24 @@ export default defineNuxtConfig({
         // "cn/config" and other subpaths still resolve to the package.
         {
           find: /^cn$/,
-          replacement: fileURLToPath(new URL('./app/lib/utils.ts', import.meta.url)),
+          replacement: fileURLToPath(
+            new URL("./app/lib/utils.ts", import.meta.url),
+          ),
         },
       ],
     },
   },
   shadcn: {
     // No prefix: components are used as <Button>, <Dialog>, …
-    prefix: '',
+    prefix: "",
     // Resolves to app/components/ui in the Nuxt 4 layout
-    componentDir: '@/components/ui',
+    componentDir: "@/components/ui",
   },
-})
+  supabase: {
+    redirectOptions: {
+      login: "/login",
+      callback: "/confirm",
+      include: ["/notes(/*)?"],
+    },
+  },
+});
