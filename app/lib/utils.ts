@@ -29,6 +29,8 @@ export const cn = createCn({
         },
       ],
       shadow: [{ shadow: ["xs", "popover", "modal", "toast", "focus"] }],
+      rounded: [{ rounded: ["card"] }],
+      "border-w": [{ border: ["thick"] }],
     },
   },
 });
