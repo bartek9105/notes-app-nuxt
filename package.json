@@ -27,6 +27,7 @@
     "@tailwindcss/vite": "^4.3.5",
     "shadcn-nuxt": "^2.9.0",
     "tailwindcss": "^4.3.5",
-    "typescript": "~6.0.3"
+    "typescript": "~6.0.3",
+    "vue-tsc": "^3.4.4"
   }
 }

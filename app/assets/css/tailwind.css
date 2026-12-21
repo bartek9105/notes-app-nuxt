@@ -240,6 +240,10 @@
   --color-foreground: var(--foreground);
   --color-background: var(--background);
 
+  /* Figma corner sizes: xs 4 (Checkbox, Kbd), sm 6, md 8, lg 10,
+     card 12 (Note Card, Toast), xl 14, 2xl 18 (Confirm Dialog), full */
+  --radius-xs: 0.25rem; /* 4px, replaces Tailwind's 2px default */
+  --radius-card: 0.75rem; /* 12px */
   --radius-sm: calc(var(--radius) * 0.6);
   --radius-md: calc(var(--radius) * 0.8);
   --radius-lg: var(--radius);
@@ -308,6 +312,12 @@
   letter-spacing: 0.04em;
   font-weight: 500;
   text-transform: uppercase;
+}
+
+/* 1.5px border (Figma: Checkbox, Search Field, selected Template Card).
+   Tailwind's border-* only takes whole pixels, so this is a named utility. */
+@utility border-thick {
+  border-width: 1.5px;
 }
 
 @utility text-code {
