@@ -1,0 +1,51 @@
+app/components/note/NoteTag.vue
+  h_22d2fe95cfac76 1-9
+app/app.vue
+  h_22d2fe95cfac76 3
+app/assets/css/tailwind.css
+  s_9f153936de70b1::t_34f9fa8ba6ba55 317-322
+  s_9f153936de70b1::t_deb1c64c8c16ec 243-246
+app/components/note/NoteCard.vue
+  s_9f153936de70b1::t_fdd5830f0eef9f 26,32-33
+  h_22d2fe95cfac76 1-18,20-21,23-25,27-31,34-36
+  s_9f153936de70b1::t_c91c91920d20ea 19,22
+package.json
+  ai_agent 30-31
+app/components/note/NoteListView.vue
+  h_22d2fe95cfac76 1-33,52-57
+  s_9f153936de70b1::t_c643381ce3c4cf 34-51
+app/components/ui/chip/index.ts
+  s_9f153936de70b1::t_dafa4c8a53419a 1-16,18-27
+  h_22d2fe95cfac76 17
+package-lock.json
+  ai_agent 27-28,3935-3993,4163-4179,4381-4387,8547-8553,12446-12487,12770-12785
+app/components/note/NoteList.vue
+  h_22d2fe95cfac76 1-157
+app/utils/formatNoteDate.ts
+  s_9f153936de70b1::t_16c21040abe0ae 1-8
+app/components/ui/chip/Chip.vue
+  s_9f153936de70b1::t_93c7fabac51993 1-34
+app/lib/utils.ts
+  s_9f153936de70b1::t_75bb132f077b27 32-33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.10",
+  "base_commit_sha": "01c0a7bb7aca29ed2c3810f4f7286a59e1784a6a",
+  "prompts": {},
+  "humans": {
+    "h_22d2fe95cfac76": {
+      "author": "Bartłomiej Matoga <bartek9105@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_9f153936de70b1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "354bbb65-8ab1-4889-a259-c3839d11d44f",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Bartłomiej Matoga <bartek9105@gmail.com>"
+    }
+  }
+}
