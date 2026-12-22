@@ -18,7 +18,7 @@ const router = useRouter();
 const activeFilter = computed(() => route.query.filter ?? "all");
 
 const assignFilter = (filter: Filter) => {
-  router.push({
+  router.replace({
     query: {
       ...route.query,
       filter: filter.value,
