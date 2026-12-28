@@ -1,7 +1,7 @@
 <script lang="ts" setup>
 useHead({
   htmlAttrs: {
-    lang: "es",
+    lang: "en",
   },
   titleTemplate: (title) => (title ? `${title} | Notes` : "Notes"),
 });
