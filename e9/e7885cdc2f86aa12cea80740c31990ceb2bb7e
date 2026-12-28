@@ -1,0 +1,61 @@
+app/components/ui/button/index.ts
+  h_22d2fe95cfac76 21
+app/components/Logo.vue
+  h_22d2fe95cfac76 1-27
+.env.example
+  h_22d2fe95cfac76 3-5
+app/components/ui/spinner/index.ts
+  s_9f153936de70b1::t_f0d98a822c64f1 1
+app/pages/sign-in.vue
+  h_22d2fe95cfac76 1-3,5,8-36,44-67
+  s_9f153936de70b1::t_c4bcf15d5e1892 4,6-7,37-43
+nuxt.config.ts
+  h_22d2fe95cfac76 6-8,37,40
+app/app.vue
+  h_22d2fe95cfac76 1-9,11
+app/pages/confirm.vue
+  h_22d2fe95cfac76 1-16,27-42
+  s_9f153936de70b1::t_c4bcf15d5e1892 17-26
+supabase/config.jsonc
+  h_22d2fe95cfac76 193,397-402
+public/images/login/google.svg
+  s_9f153936de70b1::t_0d23fcdd0a5215 1-6
+app/components/ui/button/GoogleButton.vue
+  s_9f153936de70b1::t_71496339237cb2 4
+  h_22d2fe95cfac76 12,15,17-42
+  s_9f153936de70b1::t_c4bcf15d5e1892 1-3,5-11,13-14,16
+package-lock.json
+  ai_agent 13,1395-1943,2148-2159,2288-2311,8191-8196,8281-8305,11834-11894
+app/pages/notes/index.vue
+  h_22d2fe95cfac76 1-7
+app/components/ui/spinner/Spinner.vue
+  s_9f153936de70b1::t_f0d98a822c64f1 1-20
+app/composables/useAuth.ts
+  s_9f153936de70b1::t_c4bcf15d5e1892 1-2,20-21,32-35
+  h_22d2fe95cfac76 3-19,22-31,36-42
+app/components/ui/button/Button.vue
+  h_22d2fe95cfac76 9,15
+app/middleware/guest.ts
+  s_9f153936de70b1::t_c0fb6bf71c373c 1-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.10",
+  "base_commit_sha": "e9e7885cdc2f86aa12cea80740c31990ceb2bb7e",
+  "prompts": {},
+  "humans": {
+    "h_22d2fe95cfac76": {
+      "author": "Bartłomiej Matoga <bartek9105@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_9f153936de70b1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "354bbb65-8ab1-4889-a259-c3839d11d44f",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Bartłomiej Matoga <bartek9105@gmail.com>"
+    }
+  }
+}
