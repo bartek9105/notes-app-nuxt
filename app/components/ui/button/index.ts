@@ -18,7 +18,7 @@ export { default as Button } from "./Button.vue";
  */
 export const buttonVariants = cva(
   [
-    "group/button inline-flex shrink-0 items-center justify-center whitespace-nowrap select-none",
+    "cursor-pointer group/button inline-flex shrink-0 items-center justify-center whitespace-nowrap select-none",
     "rounded-lg border border-transparent bg-clip-padding text-label",
     "transition-[color,background-color,border-color,box-shadow] outline-none",
     "active:not-aria-[haspopup]:translate-y-px",
