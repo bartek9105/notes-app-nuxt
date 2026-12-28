@@ -1,7 +1,6 @@
 <script setup lang="ts">
 import type { ButtonProps } from "./Button.vue";
 
-// Button's props are here for types only, so they still fall through to it
 interface Props extends /* @vue-ignore */ ButtonProps {
   isLoading?: boolean;
 }
