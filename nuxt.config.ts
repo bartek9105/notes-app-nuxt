@@ -3,9 +3,12 @@ import tailwindcss from "@tailwindcss/vite";
 
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
+  routeRules: {
+    "/": { redirect: "/notes" },
+  },
   compatibilityDate: "2025-07-15",
   devtools: { enabled: true },
-  modules: ["shadcn-nuxt", "@nuxtjs/supabase"],
+  modules: ["shadcn-nuxt", "@nuxtjs/supabase", "@nuxt/image"],
   css: ["~/assets/css/tailwind.css"],
   vite: {
     plugins: [tailwindcss()],
@@ -31,9 +34,10 @@ export default defineNuxtConfig({
   },
   supabase: {
     redirectOptions: {
-      login: "/login",
+      login: "/sign-in",
       callback: "/confirm",
       include: ["/notes(/*)?"],
+      saveRedirectToCookie: true,
     },
   },
 });
