@@ -13,12 +13,12 @@ const { signInWithGoogle, isLoading, errorMessage } = useAuth();
   >
     <div class="px-3 pt-3 pb-8 flex flex-col flex-1 lg:py-9 lg:pl-10">
       <div class="hidden lg:block">
-        <Logo withText />
+        <Logo with-text />
       </div>
       <div
         class="overflow-hidden rounded-2xl bg-accent-subtle pt-9 flex flex-col items-center lg:hidden"
       >
-        <Logo withText />
+        <Logo with-text />
         <NuxtImg
           src="/images/login/notes-preview-mobile.webp"
           width="351"
@@ -43,9 +43,9 @@ const { signInWithGoogle, isLoading, errorMessage } = useAuth();
           {{ errorMessage }}
         </p>
         <GoogleButton
-          @click="signInWithGoogle"
           class="mb-6 w-[327px]"
-          :isLoading="isLoading"
+          :is-loading="isLoading"
+          @click="signInWithGoogle"
         />
         <p class="text-body-sm text-fg-tertiary">
           New here? We’ll create your account automatically.

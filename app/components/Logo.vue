@@ -19,8 +19,8 @@ const { withText = false } = defineProps<{ withText?: boolean }>();
       />
     </svg>
     <span
-      class="text-xl font-semibold tracking-[-0.035em] text-fg"
       v-if="withText"
+      class="text-xl font-semibold tracking-[-0.035em] text-fg"
       >Notes</span
     >
   </span>
