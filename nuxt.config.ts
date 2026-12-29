@@ -12,7 +12,7 @@ export default defineNuxtConfig({
   },
   compatibilityDate: "2025-07-15",
   devtools: { enabled: true },
-  modules: ["shadcn-nuxt", "@nuxtjs/supabase", "@nuxt/image"],
+  modules: ["shadcn-nuxt", "@nuxtjs/supabase", "@nuxt/image", "@nuxt/eslint"],
   css: ["~/assets/css/tailwind.css"],
   vite: {
     plugins: [

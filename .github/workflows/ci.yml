@@ -15,7 +15,7 @@ concurrency:
 
 jobs:
   test:
-    name: Types and tests
+    name: Checks
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -26,7 +26,11 @@ jobs:
           cache: npm
       # Also runs "nuxt prepare", which creates the types the type check needs
       - run: npm ci
+      - name: Lint
+        run: npm run lint -- --max-warnings 0
       - name: Type check
         run: npx vue-tsc -b --noEmit
       - name: Tests
         run: npm run test:run
+      - name: Build
+        run: npm run build

@@ -7,7 +7,7 @@ interface Note {
   createdAt: Date;
 }
 
-const props = defineProps<{
+defineProps<{
   note: Note;
 }>();
 </script>
