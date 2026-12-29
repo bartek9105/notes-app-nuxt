@@ -1,0 +1,26 @@
+app/app.vue
+  s_9f153936de70b1::t_81387bf5067913 6-10
+public/favicon.svg
+  s_9f153936de70b1::t_81387bf5067913 1-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.10",
+  "base_commit_sha": "1920050aa57bf531df4d38dca4d98fa0f46ff5fb",
+  "prompts": {},
+  "humans": {
+    "h_22d2fe95cfac76": {
+      "author": "Bartłomiej Matoga <bartek9105@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_9f153936de70b1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "354bbb65-8ab1-4889-a259-c3839d11d44f",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Bartłomiej Matoga <bartek9105@gmail.com>"
+    }
+  }
+}
